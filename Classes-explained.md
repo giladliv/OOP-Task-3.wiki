@@ -4,7 +4,7 @@ we have a simulator that we build for ourselfves
 
 ## UML
 first we show you the UML of the Project
-![umlDig](/Ex3/pics/UML.png)
+![UML](/Ex3/pics/UML.png)
 
 ### Explenatin about the classes
 each class has its own porpuse:
